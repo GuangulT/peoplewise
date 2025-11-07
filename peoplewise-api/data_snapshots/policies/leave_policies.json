@@ -1,0 +1,18 @@
+[
+  {
+    "leave_policy_id": 1,
+    "leave_type_id": 1
+  },
+  {
+    "leave_policy_id": 2,
+    "leave_type_id": 2
+  },
+  {
+    "leave_policy_id": 3,
+    "leave_type_id": 3
+  },
+  {
+    "leave_policy_id": 4,
+    "leave_type_id": 4
+  }
+]

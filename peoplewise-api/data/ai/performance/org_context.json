@@ -1,0 +1,28 @@
+{
+    "version": 1,
+    "company": {
+        "name": "PeopleWise",
+        "principles": [
+            "Default to clarity",
+            "Bias for action",
+            "Operate as owners",
+            "Deliver customer value"
+        ]
+    },
+    "departments": [
+        "Engineering",
+        "Product",
+        "Design",
+        "Sales",
+        "Marketing",
+        "People Ops",
+        "Finance",
+        "Support"
+    ],
+    "glossary": {
+        "OKR": "Objectives and Key Results",
+        "SLAs": "Service Level Agreements",
+        "PR": "Pull Request / Performance Review (disambiguate by context)",
+        "NPS": "Net Promoter Score"
+    }
+}

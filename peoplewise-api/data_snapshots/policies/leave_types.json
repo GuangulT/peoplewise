@@ -1,0 +1,46 @@
+[
+  {
+    "leave_type_id": 1,
+    "code": "ANNUAL",
+    "name": "Annual Leave",
+    "is_paid": true,
+    "requires_approval": true,
+    "carryover_allowed": true,
+    "max_carryover_days": 10.0,
+    "created_at": "2025-10-17T04:32:49.589609-04:00",
+    "updated_at": "2025-10-17T04:32:49.589609-04:00"
+  },
+  {
+    "leave_type_id": 2,
+    "code": "SICK",
+    "name": "Sick Leave",
+    "is_paid": true,
+    "requires_approval": true,
+    "carryover_allowed": false,
+    "max_carryover_days": null,
+    "created_at": "2025-10-17T04:32:49.589609-04:00",
+    "updated_at": "2025-10-17T04:32:49.589609-04:00"
+  },
+  {
+    "leave_type_id": 3,
+    "code": "UNPAID",
+    "name": "Unpaid Leave",
+    "is_paid": false,
+    "requires_approval": true,
+    "carryover_allowed": false,
+    "max_carryover_days": null,
+    "created_at": "2025-10-17T04:32:49.589609-04:00",
+    "updated_at": "2025-10-17T04:32:49.589609-04:00"
+  },
+  {
+    "leave_type_id": 4,
+    "code": "PARENT",
+    "name": "Parental Leave",
+    "is_paid": true,
+    "requires_approval": true,
+    "carryover_allowed": true,
+    "max_carryover_days": null,
+    "created_at": "2025-10-17T04:32:49.589609-04:00",
+    "updated_at": "2025-10-17T04:32:49.589609-04:00"
+  }
+]

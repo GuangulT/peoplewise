@@ -1,0 +1,34 @@
+{
+    "version": 1,
+    "styles": {
+        "supportive": {
+            "tone": "encouraging, balanced, specific, bias-aware",
+            "sentence_length": "short-to-medium",
+            "do": [
+                "Lead with strengths",
+                "Offer actionable, specific next steps",
+                "Use people-first, growth-oriented language"
+            ],
+            "avoid": [
+                "Vague labels (e.g., 'rockstar')",
+                "Speculation about intent or personality",
+                "Comparisons to peers"
+            ],
+            "sample": "You consistently deliver on time and share clear updates. For the next cycle, schedule weekly checkpoints to de-risk handoffs."
+        },
+        "concise": {
+            "tone": "brief, direct, neutral",
+            "sentence_length": "short",
+            "do": [ "Prioritize facts", "One idea per sentence", "Bullet when listing items" ],
+            "avoid": [ "Over-qualifying statements", "Narratives without data" ],
+            "sample": "Met timelines and quality bars. Improve estimate accuracy by logging unknowns and revisiting mid-sprint."
+        },
+        "analytical": {
+            "tone": "data-informed, measured, specific",
+            "sentence_length": "medium",
+            "do": [ "Reference metrics provided", "State risks and mitigations" ],
+            "avoid": [ "Inventing numbers", "Attributing intent" ],
+            "sample": "Average manager rating increased from 3.4 to 3.8 this quarter. Continue pairing on code reviews to sustain this trend."
+        }
+    }
+}

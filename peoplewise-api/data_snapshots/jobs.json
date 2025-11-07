@@ -1,0 +1,242 @@
+[
+  {
+    "job_id": 1,
+    "job_title": "Software Engineer"
+  },
+  {
+    "job_id": 2,
+    "job_title": "Senior Software Engineer"
+  },
+  {
+    "job_id": 3,
+    "job_title": "Engineering Manager"
+  },
+  {
+    "job_id": 4,
+    "job_title": "Product Manager"
+  },
+  {
+    "job_id": 5,
+    "job_title": "Data Scientist"
+  },
+  {
+    "job_id": 6,
+    "job_title": "DevOps Engineer"
+  },
+  {
+    "job_id": 7,
+    "job_title": "UX Designer"
+  },
+  {
+    "job_id": 8,
+    "job_title": "Marketing Manager"
+  },
+  {
+    "job_id": 9,
+    "job_title": "Sales Representative"
+  },
+  {
+    "job_id": 10,
+    "job_title": "HR Manager"
+  },
+  {
+    "job_id": 11,
+    "job_title": "Finance Manager"
+  },
+  {
+    "job_id": 12,
+    "job_title": "CEO"
+  },
+  {
+    "job_id": 13,
+    "job_title": "CTO"
+  },
+  {
+    "job_id": 14,
+    "job_title": "VP Engineering"
+  },
+  {
+    "job_id": 15,
+    "job_title": "Director of Sales"
+  },
+  {
+    "job_id": 16,
+    "job_title": "QA Engineer"
+  },
+  {
+    "job_id": 17,
+    "job_title": "Business Analyst"
+  },
+  {
+    "job_id": 18,
+    "job_title": "Project Manager"
+  },
+  {
+    "job_id": 19,
+    "job_title": "IT Support Specialist"
+  },
+  {
+    "job_id": 20,
+    "job_title": "Content Writer"
+  },
+  {
+    "job_id": 21,
+    "job_title": "Software Engineer"
+  },
+  {
+    "job_id": 22,
+    "job_title": "Senior Software Engineer"
+  },
+  {
+    "job_id": 23,
+    "job_title": "Engineering Manager"
+  },
+  {
+    "job_id": 24,
+    "job_title": "Product Manager"
+  },
+  {
+    "job_id": 25,
+    "job_title": "Data Scientist"
+  },
+  {
+    "job_id": 26,
+    "job_title": "DevOps Engineer"
+  },
+  {
+    "job_id": 27,
+    "job_title": "UX Designer"
+  },
+  {
+    "job_id": 28,
+    "job_title": "Marketing Manager"
+  },
+  {
+    "job_id": 29,
+    "job_title": "Sales Representative"
+  },
+  {
+    "job_id": 30,
+    "job_title": "HR Manager"
+  },
+  {
+    "job_id": 31,
+    "job_title": "Finance Manager"
+  },
+  {
+    "job_id": 32,
+    "job_title": "CEO"
+  },
+  {
+    "job_id": 33,
+    "job_title": "CTO"
+  },
+  {
+    "job_id": 34,
+    "job_title": "VP Engineering"
+  },
+  {
+    "job_id": 35,
+    "job_title": "Director of Sales"
+  },
+  {
+    "job_id": 36,
+    "job_title": "QA Engineer"
+  },
+  {
+    "job_id": 37,
+    "job_title": "Business Analyst"
+  },
+  {
+    "job_id": 38,
+    "job_title": "Project Manager"
+  },
+  {
+    "job_id": 39,
+    "job_title": "IT Support Specialist"
+  },
+  {
+    "job_id": 40,
+    "job_title": "Content Writer"
+  },
+  {
+    "job_id": 41,
+    "job_title": "Software Engineer"
+  },
+  {
+    "job_id": 42,
+    "job_title": "Senior Software Engineer"
+  },
+  {
+    "job_id": 43,
+    "job_title": "Engineering Manager"
+  },
+  {
+    "job_id": 44,
+    "job_title": "Product Manager"
+  },
+  {
+    "job_id": 45,
+    "job_title": "Data Scientist"
+  },
+  {
+    "job_id": 46,
+    "job_title": "DevOps Engineer"
+  },
+  {
+    "job_id": 47,
+    "job_title": "UX Designer"
+  },
+  {
+    "job_id": 48,
+    "job_title": "Marketing Manager"
+  },
+  {
+    "job_id": 49,
+    "job_title": "Sales Representative"
+  },
+  {
+    "job_id": 50,
+    "job_title": "HR Manager"
+  },
+  {
+    "job_id": 51,
+    "job_title": "Finance Manager"
+  },
+  {
+    "job_id": 52,
+    "job_title": "CEO"
+  },
+  {
+    "job_id": 53,
+    "job_title": "CTO"
+  },
+  {
+    "job_id": 54,
+    "job_title": "VP Engineering"
+  },
+  {
+    "job_id": 55,
+    "job_title": "Director of Sales"
+  },
+  {
+    "job_id": 56,
+    "job_title": "QA Engineer"
+  },
+  {
+    "job_id": 57,
+    "job_title": "Business Analyst"
+  },
+  {
+    "job_id": 58,
+    "job_title": "Project Manager"
+  },
+  {
+    "job_id": 59,
+    "job_title": "IT Support Specialist"
+  },
+  {
+    "job_id": 60,
+    "job_title": "Content Writer"
+  }
+]

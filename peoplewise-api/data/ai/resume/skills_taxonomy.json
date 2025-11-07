@@ -1,0 +1,68 @@
+{
+    "version": 1,
+    "categories": [
+        {
+            "name": "Programming",
+            "weight": 1.0,
+            "skills": [
+                {
+                    "name": "Python",
+                    "aliases": [ "Py", "Django", "Flask", "FastAPI" ],
+                    "weight": 1.0
+                },
+                {
+                    "name": "JavaScript",
+                    "aliases": [ "JS", "Node.js", "React", "Vue" ],
+                    "weight": 0.9
+                },
+                {
+                    "name": "SQL",
+                    "aliases": [ "PostgreSQL", "MySQL", "T-SQL" ],
+                    "weight": 0.8
+                }
+            ]
+        },
+        {
+            "name": "Cloud",
+            "weight": 0.9,
+            "skills": [
+                {
+                    "name": "AWS",
+                    "aliases": [ "EC2", "S3", "Lambda", "RDS" ],
+                    "weight": 1.0
+                },
+                {
+                    "name": "Azure",
+                    "aliases": [ "AKS", "Functions" ],
+                    "weight": 0.8
+                },
+                {
+                    "name": "GCP",
+                    "aliases": [ "GKE", "Cloud Run" ],
+                    "weight": 0.8
+                }
+            ]
+        },
+        {
+            "name": "DevOps",
+            "weight": 0.8,
+            "skills": [
+                {
+                    "name": "Docker",
+                    "aliases": [ "Containers" ],
+                    "weight": 0.9
+                },
+                {
+                    "name": "Kubernetes",
+                    "aliases": [ "K8s" ],
+                    "weight": 0.9
+                },
+                {
+                    "name": "CI/CD",
+                    "aliases": [ "GitHub Actions", "GitLab CI" ],
+                    "weight": 0.8
+                }
+            ]
+        }
+    ]
+}

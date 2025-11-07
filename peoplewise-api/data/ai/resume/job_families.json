@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "families": [
+        {
+            "name": "Engineering",
+            "tracks": [
+                {
+                    "name": "Software Engineer",
+                    "levels": [ "Junior", "Mid", "Senior", "Staff", "Principal" ],
+                    "core_skills": [ "Programming", "Code Review", "Systems Design" ]
+                },
+                {
+                    "name": "Data Engineer",
+                    "levels": [ "Junior", "Mid", "Senior" ],
+                    "core_skills": [ "SQL", "ETL", "Data Modeling", "Python" ]
+                },
+                {
+                    "name": "DevOps Engineer",
+                    "levels": [ "Junior", "Mid", "Senior" ],
+                    "core_skills": [ "CI/CD", "Kubernetes", "Monitoring" ]
+                }
+            ]
+        },
+        {
+            "name": "Product",
+            "tracks": [
+                {
+                    "name": "Product Manager",
+                    "levels": [ "Associate", "PM", "Senior PM", "Group PM" ],
+                    "core_skills": [ "Roadmapping", "Prioritization", "Stakeholder Management" ]
+                }
+            ]
+        }
+    ]
+}

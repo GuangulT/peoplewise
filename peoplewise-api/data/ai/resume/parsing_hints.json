@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "regex": {
+        "email": "(?i)\\b[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}\\b",
+        "phone": "(?i)\\+?\\d[\\d\\s().-]{7,}\\d",
+        "url": "(?i)\\bhttps?://\\S+\\b",
+        "education_section": "(?i)\\b(education|academics|degrees)\\b",
+        "experience_section": "(?i)\\b(experience|work history|employment)\\b",
+        "skills_section": "(?i)\\b(skills|technologies|tooling)\\b",
+        "date_range": "(?i)(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\\.?\\s?\\d{4}\\s?(?:-|to|–|—)\\s?(present|\\d{4})"
+    },
+    "sections_order_hint": [ "contact", "summary", "skills", "experience", "education", "projects" ],
+    "max_pages": 6
+}

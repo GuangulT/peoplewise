@@ -1,0 +1,178 @@
+[
+  {
+    "department_id": 1,
+    "dept_name": "Engineering"
+  },
+  {
+    "department_id": 2,
+    "dept_name": "Product"
+  },
+  {
+    "department_id": 3,
+    "dept_name": "Sales"
+  },
+  {
+    "department_id": 4,
+    "dept_name": "Marketing"
+  },
+  {
+    "department_id": 5,
+    "dept_name": "Human Resources"
+  },
+  {
+    "department_id": 6,
+    "dept_name": "Finance"
+  },
+  {
+    "department_id": 7,
+    "dept_name": "Operations"
+  },
+  {
+    "department_id": 8,
+    "dept_name": "Customer Success"
+  },
+  {
+    "department_id": 9,
+    "dept_name": "Data Science"
+  },
+  {
+    "department_id": 10,
+    "dept_name": "Frontend Engineering"
+  },
+  {
+    "department_id": 11,
+    "dept_name": "Backend Engineering"
+  },
+  {
+    "department_id": 12,
+    "dept_name": "DevOps"
+  },
+  {
+    "department_id": 13,
+    "dept_name": "Quality Assurance"
+  },
+  {
+    "department_id": 14,
+    "dept_name": "UX/UI Design"
+  },
+  {
+    "department_id": 16,
+    "dept_name": "Content Marketing"
+  },
+  {
+    "department_id": 17,
+    "dept_name": "Technical Writing"
+  },
+  {
+    "department_id": 18,
+    "dept_name": "Recruiting"
+  },
+  {
+    "department_id": 19,
+    "dept_name": "Accounting"
+  },
+  {
+    "department_id": 20,
+    "dept_name": "Legal"
+  },
+  {
+    "department_id": 22,
+    "dept_name": "Product"
+  },
+  {
+    "department_id": 23,
+    "dept_name": "Sales"
+  },
+  {
+    "department_id": 24,
+    "dept_name": "Marketing"
+  },
+  {
+    "department_id": 27,
+    "dept_name": "Operations"
+  },
+  {
+    "department_id": 28,
+    "dept_name": "Customer Success"
+  },
+  {
+    "department_id": 32,
+    "dept_name": "DevOps"
+  },
+  {
+    "department_id": 33,
+    "dept_name": "Quality Assurance"
+  },
+  {
+    "department_id": 34,
+    "dept_name": "UX/UI Design"
+  },
+  {
+    "department_id": 35,
+    "dept_name": "Business Development"
+  },
+  {
+    "department_id": 37,
+    "dept_name": "Technical Writing"
+  },
+  {
+    "department_id": 38,
+    "dept_name": "Recruiting"
+  },
+  {
+    "department_id": 40,
+    "dept_name": "Legal"
+  },
+  {
+    "department_id": 42,
+    "dept_name": "Product"
+  },
+  {
+    "department_id": 43,
+    "dept_name": "Sales"
+  },
+  {
+    "department_id": 44,
+    "dept_name": "Marketing"
+  },
+  {
+    "department_id": 45,
+    "dept_name": "Human Resources"
+  },
+  {
+    "department_id": 47,
+    "dept_name": "Operations"
+  },
+  {
+    "department_id": 48,
+    "dept_name": "Customer Success"
+  },
+  {
+    "department_id": 52,
+    "dept_name": "DevOps"
+  },
+  {
+    "department_id": 53,
+    "dept_name": "Quality Assurance"
+  },
+  {
+    "department_id": 54,
+    "dept_name": "UX/UI Design"
+  },
+  {
+    "department_id": 57,
+    "dept_name": "Technical Writing"
+  },
+  {
+    "department_id": 58,
+    "dept_name": "Recruiting"
+  },
+  {
+    "department_id": 60,
+    "dept_name": "Legal"
+  },
+  {
+    "department_id": 63,
+    "dept_name": "Support"
+  }
+]

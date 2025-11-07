@@ -1,0 +1,24 @@
+﻿version: "3.9"
+
+services:
+  ui-dev:
+    build:
+      context: .
+      target: build          # ← stage with Vite + full deps
+    command: npm run dev -- --host
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules   # keep container’s node_modules
+    environment:
+      NODE_ENV: development
+    ports:
+      - "5173:5173"
+
+  ui:
+    build:
+      context: .
+      target: runtime        # default; could omit
+    environment:
+      NODE_ENV: production
+    ports:
+      - "3000:3000"

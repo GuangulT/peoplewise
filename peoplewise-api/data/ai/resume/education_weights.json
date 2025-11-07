@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "degrees": {
+        "phd": 1.0,
+        "masters": 0.9,
+        "bachelors": 0.8,
+        "associate": 0.6,
+        "bootcamp": 0.5,
+        "none": 0.3
+    },
+    "fields_bonus": {
+        "computer science": 0.15,
+        "software engineering": 0.15,
+        "information systems": 0.1,
+        "mathematics": 0.08,
+        "physics": 0.05
+    },
+    "recency_decay_years_half_life": 8
+}

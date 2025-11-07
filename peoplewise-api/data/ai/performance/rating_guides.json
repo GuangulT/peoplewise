@@ -1,0 +1,54 @@
+{
+    "version": 1,
+    "scales": {
+        "1-5": {
+            "1": {
+                "label": "Below Expectations",
+                "descriptor": "Outcomes regularly miss expectations; requires close support."
+            },
+            "2": {
+                "label": "Partially Meets",
+                "descriptor": "Inconsistent outcomes; developing consistency and scope."
+            },
+            "3": {
+                "label": "Meets",
+                "descriptor": "Consistent delivery at role scope and quality bar."
+            },
+            "4": {
+                "label": "Exceeds",
+                "descriptor": "Regularly exceeds scope or quality; increases team leverage."
+            },
+            "5": {
+                "label": "Outstanding",
+                "descriptor": "Exceptional, role-model impact with broad influence."
+            }
+        },
+        "0-10": {
+            "thresholds": [
+                {
+                    "max": 3.4,
+                    "label": "Below Expectations"
+                },
+                {
+                    "min": 3.5,
+                    "max": 6.4,
+                    "label": "Partially Meets"
+                },
+                {
+                    "min": 6.5,
+                    "max": 7.9,
+                    "label": "Meets"
+                },
+                {
+                    "min": 8.0,
+                    "max": 9.2,
+                    "label": "Exceeds"
+                },
+                {
+                    "min": 9.3,
+                    "label": "Outstanding"
+                }
+            ]
+        }
+    }
+}

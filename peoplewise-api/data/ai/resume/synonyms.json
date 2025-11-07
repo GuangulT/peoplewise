@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "groups": [
+        {
+            "canonical": "software engineer",
+            "aliases": [ "developer", "software developer", "programmer" ]
+        },
+        {
+            "canonical": "product manager",
+            "aliases": [ "pm", "product owner" ]
+        },
+        {
+            "canonical": "devops",
+            "aliases": [ "platform engineer", "site reliability", "sre" ]
+        },
+        {
+            "canonical": "backend",
+            "aliases": [ "server-side", "apis" ]
+        },
+        {
+            "canonical": "frontend",
+            "aliases": [ "client-side", "ui engineer" ]
+        },
+        {
+            "canonical": "machine learning",
+            "aliases": [ "ml", "ai", "deep learning" ]
+        }
+    ]
+}

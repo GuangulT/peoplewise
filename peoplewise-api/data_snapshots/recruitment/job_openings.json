@@ -1,0 +1,47 @@
+[
+  {
+    "opening_id": 1,
+    "job_id": 1,
+    "department_id": 1,
+    "opened_at": "2025-02-01",
+    "closed_at": "2025-04-15",
+    "headcount": 3,
+    "status": "closed"
+  },
+  {
+    "opening_id": 2,
+    "job_id": 2,
+    "department_id": 1,
+    "opened_at": "2025-06-01",
+    "closed_at": null,
+    "headcount": 2,
+    "status": "open"
+  },
+  {
+    "opening_id": 3,
+    "job_id": 8,
+    "department_id": 4,
+    "opened_at": "2025-05-10",
+    "closed_at": null,
+    "headcount": 1,
+    "status": "open"
+  },
+  {
+    "opening_id": 4,
+    "job_id": 9,
+    "department_id": 3,
+    "opened_at": "2025-03-01",
+    "closed_at": "2025-05-15",
+    "headcount": 5,
+    "status": "closed"
+  },
+  {
+    "opening_id": 5,
+    "job_id": 19,
+    "department_id": 63,
+    "opened_at": "2025-01-20",
+    "closed_at": "2025-03-10",
+    "headcount": 2,
+    "status": "closed"
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "generated_at": "2025-11-03T06:05:19.489027+00:00",
+  "total_files": 11,
+  "items": [
+    {
+      "path": "data\\ai\\performance\\bias_lexicon.json",
+      "category": "performance",
+      "file": "bias_lexicon.json",
+      "checksum": "540d82a3fc1a0da2c3ca48371a3288b6601fd9e537e27c292d640ecbde50f4ec",
+      "version": 1,
+      "rows": 4,
+      "modified": "2025-10-26T05:42:18.192563+00:00"
+    },
+    {
+      "path": "data\\ai\\performance\\competencies.json",
+      "category": "performance",
+      "file": "competencies.json",
+      "checksum": "05dd7115e7e8e54a6104772e6a5733348bbedef4462b8a8feb75233d5be9b5b9",
+      "version": 1,
+      "rows": 3,
+      "modified": "2025-10-26T05:41:33.768787+00:00"
+    },
+    {
+      "path": "data\\ai\\performance\\org_context.json",
+      "category": "performance",
+      "file": "org_context.json",
+      "checksum": "5ba7df45fabbb95c4810c433472182b2852a6bffe7025414c16ae5839709a810",
+      "version": 1,
+      "rows": 4,
+      "modified": "2025-10-26T05:41:56.586452+00:00"
+    },
+    {
+      "path": "data\\ai\\performance\\rating_guides.json",
+      "category": "performance",
+      "file": "rating_guides.json",
+      "checksum": "bb7aacc4141ac33543ccdac454649e4f9c7597a5a9801aedb13fa87be5013967",
+      "version": 1,
+      "rows": 2,
+      "modified": "2025-10-26T05:42:04.566333+00:00"
+    },
+    {
+      "path": "data\\ai\\performance\\red_flags.json",
+      "category": "performance",
+      "file": "red_flags.json",
+      "checksum": "0fcfa8538412be55006656d8c896d9dc7c6482e57432b08e816d45a5ebd6e0fc",
+      "version": 1,
+      "rows": 2,
+      "modified": "2025-10-26T05:42:30.545523+00:00"
+    },
+    {
+      "path": "data\\ai\\performance\\writing_styles.json",
+      "category": "performance",
+      "file": "writing_styles.json",
+      "checksum": "af731b45bee87883438d10ba20723e1b051d697e8ea41d3ad6ae4ef512504dbb",
+      "version": 1,
+      "rows": 2,
+      "modified": "2025-10-26T05:41:45.163229+00:00"
+    },
+    {
+      "path": "data\\ai\\resume\\education_weights.json",
+      "category": "resume",
+      "file": "education_weights.json",
+      "checksum": "58221a32df944b7939fb41c850319d2d3320414008a72acaf3b2da3b5b34bf3d",
+      "version": 1,
+      "rows": 4,
+      "modified": "2025-10-26T05:43:21.349084+00:00"
+    },
+    {
+      "path": "data\\ai\\resume\\job_families.json",
+      "category": "resume",
+      "file": "job_families.json",
+      "checksum": "ea0f51bdc5e10d37aa82bd67f0318b280a3765cf3e23baea2b28b69bb53f9314",
+      "version": 1,
+      "rows": 2,
+      "modified": "2025-10-26T05:43:34.723538+00:00"
+    },
+    {
+      "path": "data\\ai\\resume\\parsing_hints.json",
+      "category": "resume",
+      "file": "parsing_hints.json",
+      "checksum": "c502e93b9edf98fab4ab1fc72bcc9de690030043a78ebf98167a9e5a734339ed",
+      "version": null,
+      "rows": 0,
+      "modified": "2025-10-26T05:44:12.193188+00:00"
+    },
+    {
+      "path": "data\\ai\\resume\\skills_taxonomy.json",
+      "category": "resume",
+      "file": "skills_taxonomy.json",
+      "checksum": "fefb2a36a3328489b4512aa36f6a9fb3f91b9ba20789352f679d90e8cb1521d2",
+      "version": 1,
+      "rows": 2,
+      "modified": "2025-10-26T05:43:46.065825+00:00"
+    },
+    {
+      "path": "data\\ai\\resume\\synonyms.json",
+      "category": "resume",
+      "file": "synonyms.json",
+      "checksum": "d58bac4b0f21cc00a9ca18d6bc487ac8e6a140cfbc55a44c27ce2af19aed5b35",
+      "version": 1,
+      "rows": 2,
+      "modified": "2025-10-26T05:44:21.890796+00:00"
+    }
+  ]
+}

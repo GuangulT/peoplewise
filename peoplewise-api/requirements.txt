@@ -1,0 +1,56 @@
+# --- Core API / Auth / DB ---
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy>=2.0
+asyncpg
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]==1.7.4
+pwdlib[argon2,bcrypt]
+argon2-cffi
+structlog
+alembic
+setuptools
+fastapi-users[sqlalchemy]
+python-multipart
+boto3
+
+# Local filesystem uploads
+aiofiles
+
+# Windows-only filetype detection (use python-magic on Unix)
+python-magic-bin; sys_platform == "win32"
+python-magic; sys_platform != "win32"
+
+# Optional S3-compatible local storage (MinIO client)
+minio
+
+# --- Document parsing / previews ---
+pdfplumber
+pypdf
+docx2txt
+python-pptx
+openpyxl
+mammoth                # DOCX -> HTML
+pytesseract            # needs Tesseract installed on system
+Pillow
+chardet
+langdetect
+filetype
+pdf2image              # needs Poppler on system
+
+# --- NLP / AI ranking (local) ---
+sentence-transformers
+torch                  # if install fails, install via extra index: https://download.pytorch.org/whl/cpu
+scikit-learn
+numpy
+scipy
+faiss-cpu
+spacy
+spacy-lookups-data
+phonenumbers
+email-validator
+
+# --- Dev / formatting ---
+black

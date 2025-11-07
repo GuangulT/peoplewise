@@ -1,0 +1,66 @@
+services:
+  # ---------- PostgreSQL Database ----------
+  db:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_DB: peoplewise_db
+      POSTGRES_USER: peoplewise_user
+      POSTGRES_PASSWORD: peoplewise_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./complete_database.sql:/docker-entrypoint-initdb.d/01-complete.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U peoplewise_user -d peoplewise_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ---------- Backend API ----------
+  server:
+    build:
+      context: ./peoplewise-api
+    env_file:
+      - ./peoplewise-api/.env
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    command: uvicorn src.main:app --host 0.0.0.0 --port 8000 --reload
+
+  # ---------- Frontend Production ----------
+  ui:
+    build:
+      context: ./Front End/peoplewiseAI-react
+      target: runtime
+    environment:
+      NODE_ENV: production
+      VITE_API_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - server
+
+  # ---------- Frontend Development ----------
+  ui-dev:
+    profiles: ["dev"]
+    build:
+      context: ./Front End/peoplewiseAI-react
+      target: build
+    command: npm run dev -- --host
+    volumes:
+      - ./Front End/peoplewiseAI-react:/usr/src/app
+      - /usr/src/app/node_modules
+    environment:
+      NODE_ENV: development
+      VITE_API_URL: http://localhost:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - server
+
+volumes:
+  postgres_data:

@@ -1,0 +1,62 @@
+{
+    "version": 1,
+    "scale": "1-5",
+    "competencies": [
+        {
+            "name": "Ownership",
+            "definition": "Takes responsibility for outcomes, follows through, proactively removes blockers.",
+            "positive_signals": [
+                "Volunteers solutions and sees them through to completion",
+                "Surfaces risks early with mitigation options",
+                "Follows up on dependencies without being asked"
+            ],
+            "growth_signals": [
+                "Needs reminders to close tasks",
+                "Escalates late without proposing options",
+                "Leaves ambiguous ownership on cross-team items"
+            ]
+        },
+        {
+            "name": "Collaboration",
+            "definition": "Works well across functions, shares context, and builds trust.",
+            "positive_signals": [
+                "Adapts communication to audience",
+                "Solicits feedback and incorporates it",
+                "Unblocks peers and documents decisions"
+            ],
+            "growth_signals": [
+                "Over-relies on one channel (e.g., chat) for critical info",
+                "Delays reviews or feedback cycles",
+                "Defensive responses to feedback"
+            ]
+        },
+        {
+            "name": "Execution",
+            "definition": "Delivers high-quality work on time with attention to detail.",
+            "positive_signals": [
+                "Consistently hits agreed milestones",
+                "Breaks work into reviewable increments",
+                "Automates repetitive tasks"
+            ],
+            "growth_signals": [
+                "Frequent carry-overs without replan",
+                "Quality issues discovered by others",
+                "Slow to respond to production issues"
+            ]
+        },
+        {
+            "name": "Communication",
+            "definition": "Clear, concise, and audience-aware written and verbal communication.",
+            "positive_signals": [
+                "Summarizes tradeoffs and decisions",
+                "Uses data and examples to support points",
+                "Shares updates proactively"
+            ],
+            "growth_signals": [
+                "Uses jargon without context",
+                "Long updates without clear ask",
+                "Missing status on critical work"
+            ]
+        }
+    ]
+}

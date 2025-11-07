@@ -1,0 +1,20 @@
+{
+    "version": 1,
+    "signals": [
+        {
+            "key": "attendance",
+            "description": "Unreliable presence impacting commitments.",
+            "keywords_any": [ "absent", "late", "no show", "unresponsive" ]
+        },
+        {
+            "key": "quality_gaps",
+            "description": "Repeated quality issues or bug regressions.",
+            "keywords_any": [ "defect", "rollback", "rework", "postmortem" ]
+        },
+        {
+            "key": "collaboration_breakdown",
+            "description": "Patterns of conflict, missed handoffs, siloing information.",
+            "keywords_any": [ "conflict", "handoff", "silo", "did not respond" ]
+        }
+    ]
+}

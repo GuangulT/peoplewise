@@ -1,0 +1,33 @@
+{
+    "version": 1,
+    "discouraged_terms": [
+        "aggressive",
+        "emotional",
+        "bossy",
+        "abrasive",
+        "genius",
+        "rockstar",
+        "culture fit",
+        "not a leader"
+    ],
+    "neutral_replacements": {
+        "aggressive": "overly direct in communication",
+        "emotional": "highly reactive under pressure",
+        "bossy": "directive without context",
+        "abrasive": "abrupt in tone",
+        "genius": "highly skilled",
+        "rockstar": "consistently high performer",
+        "culture fit": "aligns/does not align with stated principles",
+        "not a leader": "needs to demonstrate leadership behaviors"
+    },
+    "patterns": [
+        {
+            "regex": "\\b(always|never)\\b",
+            "tip": "Avoid absolutes; be specific and time-bound."
+        },
+        {
+            "regex": "\\bjust\\b",
+            "tip": "Minimize dismissive modifiers."
+        }
+    ]
+}

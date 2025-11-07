@@ -1,0 +1,117 @@
+{
+  "generated_at": "2025-11-03T06:05:18+00:00",
+  "items": [
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\employees.ndjson.gz",
+      "rows": 37,
+      "checksum": "87fa4489bc88ddf498bafd4a52e4ab9434d70c40ee92992596343704bdfd420a",
+      "format": "ndjson.gz",
+      "table": "employee"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\departments.json",
+      "rows": 44,
+      "checksum": "075961bfe49bdb8526dc81a41136fa358519c66bf6957b0c0abe6e4da856aa09",
+      "format": "json",
+      "table": "department"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\jobs.json",
+      "rows": 60,
+      "checksum": "441eb2daf008dd72103da1cb48fec050b7ed3409a65835c393691962cff5e8d7",
+      "format": "json",
+      "table": "job"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\policies\\leave_types.json",
+      "rows": 4,
+      "checksum": "185b8719d477f738d0d71838bbf77c594434b9f895093480415a81145170ed3b",
+      "format": "json",
+      "table": "leave_type"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\policies\\leave_policies.json",
+      "rows": 4,
+      "checksum": "68646da59974b1e0675b45b342b83b8527e73e89b53520eee5a9535c0cb70d8f",
+      "format": "json",
+      "table": "leave_policy"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\policies\\holiday_calendar.json",
+      "rows": 24,
+      "checksum": "37f6fc0d978e9db5719cd8097441cbae5c301d4c3e509c3604bd8a579707a10a",
+      "format": "json",
+      "table": "holiday_calendar"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\leave\\leave_balances.ndjson.gz",
+      "rows": 75,
+      "checksum": "95fabc8030063cca7c674ea89e74ef176641ece1d678f3b979de5f3cdd02d63a",
+      "format": "ndjson.gz",
+      "table": "employee_leave_balance"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\leave\\leave_requests.ndjson.gz",
+      "rows": 5,
+      "checksum": "22a7b99c07378d9a94a95ce9decff8b0effd932c885e5eaed0779e538a40122d",
+      "format": "ndjson.gz",
+      "table": "leave_request"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\performance\\ai_perf_feedback.ndjson.gz",
+      "rows": 0,
+      "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "format": "ndjson.gz",
+      "table": "ai_perf_feedback"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\performance\\objectives.ndjson.gz",
+      "rows": 24,
+      "checksum": "e7ae211e518d73e67fa3ca58744714fabf73610c9710c47c05980d15c8fac48d",
+      "format": "ndjson.gz",
+      "table": "objective"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\performance\\reviews.ndjson.gz",
+      "rows": 48,
+      "checksum": "57271e22209a268afed5011d8efdb10bf9667e46d4699b1b0b0047e2c9a71490",
+      "format": "ndjson.gz",
+      "table": "managerreview/selfassessment"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\recruitment\\job_openings.json",
+      "rows": 5,
+      "checksum": "ae52f5452fa8fdd0744c736c5702c2ecec85ebcf717b1877a1350475a9741e47",
+      "format": "json",
+      "table": "job_opening"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\recruitment\\applications.ndjson.gz",
+      "rows": 20,
+      "checksum": "7c162ae2a0da6eccd226acd271a4c89fa6095147ab9a51fc72535192e64ebec7",
+      "format": "ndjson.gz",
+      "table": "application"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\recruitment\\ai_candidate_score.ndjson.gz",
+      "rows": 1,
+      "checksum": "c41bc65abb6a89685931db40f8be1ac2871a18d36f1b36b413ab02f309f00eee",
+      "format": "ndjson.gz",
+      "table": "ai_candidate_score"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\compliance\\certifications.ndjson.gz",
+      "rows": 40,
+      "checksum": "319b8afa1334067a9e072ea6bbeaa1375e01d4586c612b56dab3d132c805a67e",
+      "format": "ndjson.gz",
+      "table": "certification"
+    },
+    {
+      "path": "C:\\Users\\tewod\\Documents\\Endless-Moments-HR\\peoplewise-api\\data_snapshots\\compliance\\work_authorizations.ndjson.gz",
+      "rows": 0,
+      "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "format": "ndjson.gz",
+      "table": "work_authorization"
+    }
+  ]
+}
