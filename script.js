@@ -93,11 +93,13 @@ pngBtn.addEventListener('click',async()=>{
  pngBtn.disabled=true;label.textContent=lang==='am'?'PNG እየተዘጋጀ ነው...':'Creating PNG…';
  try{
    const canvas=await renderPNG();
-   const url=canvas.toDataURL('image/png');
-   if(!url.startsWith('data:image/png'))throw new Error('PNG encoding failed');
+   if(typeof canvas.toBlob!=='function')throw new Error('PNG export is not supported by this browser');
+   const blob=await new Promise((resolve,reject)=>canvas.toBlob(file=>file?resolve(file):reject(new Error('PNG encoding failed')),'image/png'));
    const safeName=guest().replace(/[^\w\u1200-\u137F-]+/g,'-').slice(0,35)||'Invitation';
    const filename='Tewodros-Hamere-'+safeName+'-'+lang+'.png';
-   const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();
+   const url=URL.createObjectURL(blob);
+   try{const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();}
+   finally{setTimeout(()=>URL.revokeObjectURL(url),1000);}
    notify(lang==='am'?'PNG ምስሉ ለማውረድ ተዘጋጅቷል።':'PNG invitation saved to your downloads.');
  }catch(error){console.error('PNG export error:',error);notify(lang==='am'?'PNG ማውረድ አልተቻለም። ለማተም ይሞክሩ።':'PNG export failed. Try Print / Save as PDF.');}
  finally{pngBtn.disabled=false;label.textContent=original;}

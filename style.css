@@ -16,5 +16,30 @@
 
 /* 2026-12-26: Background and exported PNG use the same new artwork. */
 .invite{aspect-ratio:860/1184!important; min-height:0!important; height:auto!important; background-image:url("assets/wedding-background.png")!important; background-size:100% 100%!important;}
-@media(max-width:600px){.invite{min-height:0!important;aspect-ratio:860/1184!important;}}
-@media(max-width:390px){.invite{min-height:0!important;}}
+@media(max-width:760px){
+  .invite{height:auto!important;min-height:0!important;aspect-ratio:860/1184!important}
+  .invite-content{top:15%;bottom:7%;left:10%;right:10%}
+  .invite-content>*{flex:0 0 auto}
+  .name{font-size:clamp(30px,9vw,46px);line-height:1.05}
+  .date-block{width:100%;gap:5px}
+  .date-side{letter-spacing:0;line-height:1.35}
+  .date-side.am{font-size:clamp(9px,2.4vw,12px)}
+}
+@media(max-width:395px){
+  .invite-content{top:10%;bottom:3%}
+  .body-copy{font-size:12px}
+  .body-copy.am{font-size:9px}
+  .guest-line{font-size:12px;min-height:14px;padding:0 8px 2px}
+  .date-side{font-size:8px}
+  .date-side.am{font-size:9px}
+  .venue-details{font-size:10px}
+  .venue-details.am{font-size:8px}
+  body[data-lang="en"] .invite-content{top:8%;bottom:3%}
+  body[data-lang="en"] .invite-label{font-size:9px;letter-spacing:.08em;line-height:1.25}
+  body[data-lang="en"] .name{font-size:clamp(30px,9vw,38px);line-height:1.05}
+  body[data-lang="en"] .body-copy{font-size:10px;line-height:1.25}
+  body[data-lang="en"] .date-center .day{font-size:clamp(30px,9vw,38px);line-height:1}
+  body[data-lang="en"] .date-center .year{font-size:12px}
+  body[data-lang="en"] .date-side{font-size:7px;line-height:1.2;padding:3px 1px}
+  body[data-lang="en"] .closing{font-size:8px}
+}
